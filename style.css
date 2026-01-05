@@ -1,0 +1,133 @@
+   
+
+
+body{
+    background-color: rgb(217, 243, 243);
+}
+
+.box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* margin: 13px; */
+
+
+}
+
+img{
+    border-radius: 23px;
+    box-shadow: 12px 12px 22px;
+}
+
+/* .box2{
+    border: 2px solid rgb(56, 235, 12);
+    height: 33px;
+    background-color: rgb(48, 226, 12);
+} */
+
+.text{  
+    position: absolute;
+    /* display: inline-block; */
+    font-size: 63px;
+    color: rgb(2, 0, 150);
+    text-decoration: none;
+    letter-spacing: 43px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+       text-shadow: 23px 33px 43px;   
+       /* font-style: italic; */
+       font-weight: bold;
+       margin-top: 173px;
+       margin-left: 93px;
+       
+}
+
+
+
+nav{
+    background-color: rgb(143, 224, 245);
+    height: 83px;
+    font-family: 'Times New Roman', Times, serif;
+    
+   
+    
+}
+
+nav ul{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap:133px;
+    font-size: 23px;
+    /* color: rgb(0, 0, 0); */
+    /* text-decoration: none; */
+    list-style-type: disc;
+    /* color: rgb(0, 0, 24); */
+  
+    
+
+
+}
+
+nav ul li{
+
+    display: flex;
+    cursor: pointer;
+    text-decoration: dotted;
+    list-style-type: disc;
+    padding: 23px;
+    gap: 5px;
+    /* color: rgb(0, 0, 0); */
+    
+
+}
+
+ul li a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    text-decoration: dotted;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.but{
+        display: flex;
+        /* text-align: center; */
+        justify-content: center;
+        align-items: center;
+/* width: 23px; */
+height: 83px;
+
+button{
+    height: 53px;
+    width: 213px;
+    border-radius: 12px;
+    color: rgb(3, 20, 0);
+    background-color: rgb(148, 247, 214);
+}
+
+button:hover{
+         background-color: rgb(32, 93, 223);
+         color: rgb(247, 96, 96);
+}
+}
+
+
+  .main h1{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  }
+
+    .main h2{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+  }
+
+  .main p{
+    font-size: 23px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
